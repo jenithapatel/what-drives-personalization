@@ -1,13 +1,35 @@
-# Explicit Style Extraction for Personalized Long-Form Generation: What Helps and What Doesn't
+<div align="center">
 
-Code, prompts and example outputs for our study of inference-time personalization on the
-[LongLaMP](https://github.com/LongLaMP-benchmark/LongLaMP-Benchmark) benchmark. The paper is currently under review.
+# Explicit Style Extraction for Personalized Long-Form Text Generation
+
+[![arXiv](https://img.shields.io/badge/arXiv-2611.27211-b31b1b.svg)](https://arxiv.org/abs/2611.27211)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](requirements.txt)
+
+Jenitha Reddy Patel<sup>1</sup>, Sameeksha Kini<sup>1</sup>, Amulya Rayasam<sup>1</sup>, Anisa Dye<sup>1</sup>,
+Abhinav Sharma<sup>2</sup>, Sai Karthik Navuluru<sup>3</sup>, Bo Ni<sup>4</sup>, Li Li<sup>5</sup>, Junda Wu<sup>6,7</sup>,
+Tong Yu<sup>6</sup>, Nedim Lipka<sup>6</sup>, Xiaolei Huang<sup>8,9</sup>, Tyler Derr<sup>4</sup>, Yue Zhao<sup>5</sup>,
+Zhengzhong Tu<sup>10</sup>, Yu Wang<sup>11,12</sup>, Hongjie Chen<sup>13</sup>, Thien Huu Nguyen<sup>12,14</sup>,
+Nesreen K. Ahmed<sup>15</sup>, Franck Dernoncourt<sup>6</sup>, Ryan A. Rossi<sup>16</sup>
+
+<sup>1</sup>University of Chicago · <sup>2</sup>University of Massachusetts Amherst · <sup>3</sup>University of Texas at Dallas ·
+<sup>4</sup>Vanderbilt University · <sup>5</sup>University of Southern California · <sup>6</sup>Adobe Research ·
+<sup>7</sup>UCSD · <sup>8</sup>University of Missouri · <sup>9</sup>University of Memphis ·
+<sup>10</sup>Texas A&M University · <sup>11</sup>University of Georgia · <sup>12</sup>University of Oregon ·
+<sup>13</sup>Dolby Laboratories · <sup>14</sup>Amazon · <sup>15</sup>Cisco · <sup>16</sup>Zillow
+
+[Paper (arXiv)](https://arxiv.org/abs/2611.27211) · [Reproduction guide](docs/REPRODUCING.md) · [Examples](examples/)
+
+</div>
+
+This repository contains the code, prompts and example outputs for our study of inference-time personalization on the
+[LongLaMP](https://github.com/LongLaMP-benchmark/LongLaMP-Benchmark) benchmark. It covers the experiments in the
+arXiv paper and the follow-up experiments added during review (matched-budget control, second judge, reference-free
+evaluation, human study and extraction audit).
 
 **StylePrism** is a taxonomy of 28 stylistic aspects in 7 categories. An LLM fills it from a user's past writing,
 producing an explicit style profile with quoted evidence and habits to avoid. **SP-Refine** extracts this profile,
 drafts from the user's samples, and revises the draft twice against both. We compare it with LongLaMP's
-retrieval-augmented baseline and with ablations that isolate each step. We evaluate with reference-based metrics, two
-LLM judges, a reference-free pairwise judge, an authorship model and a blinded human study.
+retrieval-augmented baseline and with ablations that isolate each step.
 
 ![SP-Refine and its ablations](docs/assets/methods.png)
 
@@ -128,4 +150,25 @@ LongLaMP is downloaded from the Hugging Face Hub by notebook 01 and is not redis
 
 ## Citation
 
-The paper is under review. Citation details will be added on publication.
+If you use this code or StylePrism, please cite:
+
+```bibtex
+@article{patel2026explicit,
+  title   = {Explicit Style Extraction for Personalized Long-Form Text Generation},
+  author  = {Patel, Jenitha Reddy and Kini, Sameeksha and Rayasam, Amulya and Dye, Anisa and Sharma, Abhinav and
+             Navuluru, Sai Karthik and Ni, Bo and Li, Li and Wu, Junda and Yu, Tong and Lipka, Nedim and
+             Huang, Xiaolei and Derr, Tyler and Zhao, Yue and Tu, Zhengzhong and Wang, Yu and Chen, Hongjie and
+             Nguyen, Thien Huu and Ahmed, Nesreen K. and Dernoncourt, Franck and Rossi, Ryan A.},
+  journal = {arXiv preprint arXiv:2611.27211},
+  year    = {2026}
+}
+```
+
+## Acknowledgments
+
+This work began as a University of Chicago capstone project sponsored by Adobe Research, advised by
+Prof. Ashish Pujari. We thank the authors of LongLaMP for releasing the benchmark and its evaluation code.
+
+## Contact
+
+Jenitha Reddy Patel, jenithapatel@uchicago.edu. Questions and issues are welcome through GitHub issues.
