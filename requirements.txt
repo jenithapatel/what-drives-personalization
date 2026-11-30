@@ -1,0 +1,23 @@
+# Python 3.10+ recommended. Lower bounds only; the experiments ran on recent versions of each package.
+# LLM APIs
+openai>=1.40
+anthropic>=0.40
+python-dotenv>=1.0
+# Data, retrieval, authorship model
+datasets>=2.19
+transformers>=4.41
+torch>=2.2
+einops>=0.7
+# Reference-based metrics (LongLaMP evaluator)
+evaluate>=0.4
+rouge_score>=0.1.2
+nltk>=3.8
+sacrebleu>=2.4
+absl-py>=2.0
+# Analysis
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+openpyxl>=3.1
+# Notebooks
+jupyter>=1.0

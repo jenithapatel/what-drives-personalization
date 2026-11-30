@@ -1,0 +1,218 @@
+[
+ {
+  "task": "generation_abstract",
+  "generator": "Grok-4.1-Fast",
+  "id": "idx_4405",
+  "rank": 0
+ },
+ {
+  "task": "generation_abstract",
+  "generator": "Grok-4.1-Fast",
+  "id": "idx_3688",
+  "rank": 1
+ },
+ {
+  "task": "generation_abstract",
+  "generator": "Grok-4.1-Fast",
+  "id": "idx_869",
+  "rank": 2
+ },
+ {
+  "task": "generation_abstract",
+  "generator": "Grok-4.1-Fast",
+  "id": "idx_2643",
+  "rank": 3
+ },
+ {
+  "task": "generation_abstract",
+  "generator": "GPT-5.4-nano",
+  "id": "idx_3130",
+  "rank": 0
+ },
+ {
+  "task": "generation_abstract",
+  "generator": "GPT-5.4-nano",
+  "id": "idx_1233",
+  "rank": 1
+ },
+ {
+  "task": "generation_abstract",
+  "generator": "GPT-5.4-nano",
+  "id": "idx_2197",
+  "rank": 2
+ },
+ {
+  "task": "generation_abstract",
+  "generator": "GPT-5.4-nano",
+  "id": "idx_4340",
+  "rank": 3
+ },
+ {
+  "task": "generation_abstract",
+  "generator": "DeepSeek-V4-Flash",
+  "id": "idx_3915",
+  "rank": 0
+ },
+ {
+  "task": "generation_abstract",
+  "generator": "DeepSeek-V4-Flash",
+  "id": "idx_575",
+  "rank": 1
+ },
+ {
+  "task": "generation_abstract",
+  "generator": "DeepSeek-V4-Flash",
+  "id": "idx_1681",
+  "rank": 2
+ },
+ {
+  "task": "generation_abstract",
+  "generator": "DeepSeek-V4-Flash",
+  "id": "idx_2463",
+  "rank": 3
+ },
+ {
+  "task": "product_review_writing",
+  "generator": "Grok-4.1-Fast",
+  "id": "idx_556",
+  "rank": 0
+ },
+ {
+  "task": "product_review_writing",
+  "generator": "Grok-4.1-Fast",
+  "id": "idx_723",
+  "rank": 1
+ },
+ {
+  "task": "product_review_writing",
+  "generator": "Grok-4.1-Fast",
+  "id": "idx_1771",
+  "rank": 2
+ },
+ {
+  "task": "product_review_writing",
+  "generator": "Grok-4.1-Fast",
+  "id": "idx_1776",
+  "rank": 3
+ },
+ {
+  "task": "product_review_writing",
+  "generator": "GPT-5.4-nano",
+  "id": "idx_393",
+  "rank": 0
+ },
+ {
+  "task": "product_review_writing",
+  "generator": "GPT-5.4-nano",
+  "id": "idx_657",
+  "rank": 1
+ },
+ {
+  "task": "product_review_writing",
+  "generator": "GPT-5.4-nano",
+  "id": "idx_1777",
+  "rank": 2
+ },
+ {
+  "task": "product_review_writing",
+  "generator": "GPT-5.4-nano",
+  "id": "idx_716",
+  "rank": 3
+ },
+ {
+  "task": "product_review_writing",
+  "generator": "DeepSeek-V4-Flash",
+  "id": "idx_1538",
+  "rank": 0
+ },
+ {
+  "task": "product_review_writing",
+  "generator": "DeepSeek-V4-Flash",
+  "id": "idx_553",
+  "rank": 1
+ },
+ {
+  "task": "product_review_writing",
+  "generator": "DeepSeek-V4-Flash",
+  "id": "idx_444",
+  "rank": 2
+ },
+ {
+  "task": "product_review_writing",
+  "generator": "DeepSeek-V4-Flash",
+  "id": "idx_1043",
+  "rank": 3
+ },
+ {
+  "task": "topic_writing",
+  "generator": "Grok-4.1-Fast",
+  "id": "idx_1095",
+  "rank": 0
+ },
+ {
+  "task": "topic_writing",
+  "generator": "Grok-4.1-Fast",
+  "id": "idx_994",
+  "rank": 1
+ },
+ {
+  "task": "topic_writing",
+  "generator": "Grok-4.1-Fast",
+  "id": "idx_1166",
+  "rank": 2
+ },
+ {
+  "task": "topic_writing",
+  "generator": "Grok-4.1-Fast",
+  "id": "idx_2397",
+  "rank": 3
+ },
+ {
+  "task": "topic_writing",
+  "generator": "GPT-5.4-nano",
+  "id": "idx_1706",
+  "rank": 0
+ },
+ {
+  "task": "topic_writing",
+  "generator": "GPT-5.4-nano",
+  "id": "idx_1907",
+  "rank": 1
+ },
+ {
+  "task": "topic_writing",
+  "generator": "GPT-5.4-nano",
+  "id": "idx_2078",
+  "rank": 2
+ },
+ {
+  "task": "topic_writing",
+  "generator": "GPT-5.4-nano",
+  "id": "idx_1342",
+  "rank": 3
+ },
+ {
+  "task": "topic_writing",
+  "generator": "DeepSeek-V4-Flash",
+  "id": "idx_2238",
+  "rank": 0
+ },
+ {
+  "task": "topic_writing",
+  "generator": "DeepSeek-V4-Flash",
+  "id": "idx_1598",
+  "rank": 1
+ },
+ {
+  "task": "topic_writing",
+  "generator": "DeepSeek-V4-Flash",
+  "id": "idx_1993",
+  "rank": 2
+ },
+ {
+  "task": "topic_writing",
+  "generator": "DeepSeek-V4-Flash",
+  "id": "idx_2342",
+  "rank": 3
+ }
+]
