@@ -1,0 +1,20 @@
+# credentials — never commit these
+config/*.env
+*.env
+
+# generated run outputs
+runs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
